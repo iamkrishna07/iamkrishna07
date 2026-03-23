@@ -2,7 +2,7 @@
 <h3 align="center">MERN Stack Developer | AI/ML Student | Problem Solver</h3>
 
 <p align="center">
-  <a href="#">LeetCode Profile</a>
+  <a href="https://leetcode.com/u/Krishna_Mariwad/">LeetCode Profile</a>
 </p>
 
 ---
